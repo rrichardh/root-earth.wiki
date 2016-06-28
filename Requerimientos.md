@@ -14,3 +14,5 @@
 
 El Demo en primera instancia será una aplicación web.
 Se usará Node.Js V4.4.5
+
+Desarrolador: Huamantingo Navarro Ricardo Richard.
